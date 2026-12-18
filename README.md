@@ -732,3 +732,17 @@ If you use EvoSkill in your research, please cite the [original paper](https://a
 ## License
 
 This project is licensed under the Apache 2.0 License - see the [LICENSE](LICENSE) file for details.
+
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Aggregate** | Cluster of domain entities treated as one unit |
+| **Repository** | Data access abstraction — Spring Data interface |
+| **DTO** | Data Transfer Object — shape for API I/O |
+| **Entity** | Persistent domain object (JPA `@Entity`) |
+| **Service** | Business logic layer |
+| **Controller** | HTTP endpoint handler |
+| **Persistence** | Database/storage concerns |
+| **Projection** | Optimized read model for specific queries |
