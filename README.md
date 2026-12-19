@@ -779,3 +779,10 @@ INFO  [TaskExecutor] Waiting for 12 active tasks to complete...
 INFO  [DataSource] Closed connection pool.
 INFO  [Main] EvoSkill stopped cleanly in 8 seconds.
 ```
+
+
+## ✨ Contributors
+Thanks to all people who contributed to this project!
+[![Contributors](https://contrib.rocks/image?repo=firasdibe/EvoSkill)](https://github.com/firasdibe/EvoSkill/graphs/contributors)
+## 📄 License
+MIT
